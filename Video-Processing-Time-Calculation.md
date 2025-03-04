@@ -1,4 +1,3 @@
-## Video Processing Time Calculation:
 
 The process for calculating the time required to process a video based on its duration, frame rate (FPS), and Darknet-Frames-Rate (DFR).
 
