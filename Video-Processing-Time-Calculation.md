@@ -22,9 +22,9 @@ The processing time is determined by dividing the total number of frames by the 
 
 `Processing Time (in seconds) = Total Frames / DFR`
 
-For 5400 frames processed at 90 FPS:
+For 5400 frames processed at 90 DFR:
 
 `5400 frames / 90 DFR = 60 seconds`
 
 ### Conclusion:
-A 3-minute video at 30 FPS will take approximately **60 seconds (1 minute)** to process when the Darknet-Frames-Rate (DFR) is set to 90 FPS.
+A 3-minute video at 30 FPS will take approximately **60 seconds (1 minute)** to process when the Darknet-Frames-Rate (DFR) is set to 90 DFR.
